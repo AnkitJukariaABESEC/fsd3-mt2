@@ -1,7 +1,7 @@
 // Update with your actual Name and Roll Number before final submission
 export const STUDENT_INFO = {
-  name: "Your Name",
-  rollNumber: "Your Roll Number",
+  name: "Ankit Jukaria",
+  rollNumber: "2500320100207",
 };
 
 const Footer = () => {
